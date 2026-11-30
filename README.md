@@ -12,6 +12,32 @@ Every lesson has an **animated diagram**, a **code view** that types real Go exa
 
 ---
 
+## 📘 HOW IT WORKS
+
+**Where it fits:** Security lane, step 3 of the [post-CCP study roadmap](https://rmctech-ai.github.io/roadmap.html).
+
+| | |
+|---|---|
+| **The lab** | **Playground**: real Go compiled to WebAssembly, with the crypto packages security code needs. |
+| **What you type** | Go code. Compile errors read exactly like `go build`. |
+| **Course tip** | If Go is new, do Go Explorer lessons 1–11 first. |
+| **Then do it for real** | Add the course's checks (hashing, tokens, headers) to your own API. |
+
+Everything runs in your browser. Nothing touches a real AWS account, so break things freely.
+
+**The study loop (60–90 min per lesson)**
+
+1. Read the overview and the "why" (5 min). Say where you'd use it at work.
+2. Walk the 5 steps with the **Diagram** tab open (20 min). Write down each Memory Hook.
+3. Retype the commands or code in the lab. Don't copy-paste (15 min).
+4. Take the quiz (5 min). Reread the step behind every wrong answer.
+5. Do the ⚑ challenge **without the hint** (15–30 min). Hint only after 15 minutes stuck.
+6. Log it (5 min): one line in your learning log with what you built and what surprised you.
+
+Progress and XP live in this browser's local storage, so study on one browser profile. Sunday: reread the Cheat Sheet and redo one old challenge with no hints.
+
+---
+
 ## ▶ Run it
 
 No build step. Plain HTML/CSS/JS plus a WebAssembly Go engine.
